@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../../../../static/css/demo.css">
+<script src="../../../../../static/js/demo.js" data-save="Bu bir demo, hiçbir şey kaydedilmez." data-off="Bu bölüm demoda yok." data-sample="Bu örnek bir sonuçtur. Gerçek sitede öğrencinin kendi cevapları değerlendirilir."></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#E30A17">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <title>Kiyimlar — Program</title>
+  <link rel="icon" href="../../../../../static/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../../../../static/icons/icon-180.png?v=1798266645">
+  <meta name="apple-mobile-web-app-title" content="Turk tili">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../../../static/css/app.css?v=1798286369">
+  <script src="../../../../../static/js/app.js?v=1798286579" defer></script>
+</head>
+<body class="">
+<div class="demo-bar"><span>Demo</span><a href="../../../../oqituvchi/admin/">Öğretmen paneli</a><a href="../../../../../">Demodan çık</a></div>
+  <div class="topbar" aria-hidden="true"></div>
+  <div class="blob" aria-hidden="true"></div>
+  <main class="page ">
+<a class="back" href="../">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+  Program
+</a>
+<header class="page__head">
+  <p class="eyebrow eyebrow--muted">
+    Pazar, 25 Ekim, 19:00 · 60 dakika
+  </p>
+  <h1 class="h1 h1--sm">Kiyimlar</h1>
+</header>
+<div class="actions actions--lesson">
+    <a class="btn btn--primary" href="#" data-demo-off="Gerçek sitede burada görüntülü ders açılır." target="_blank" rel="noopener noreferrer">
+      <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z"/></svg>
+      Ders kaydını izle
+    </a>
+</div>
+<section class="section">
+  <h2 class="section__title">Ders notu</h2>
+  <div class="prose prose--section"><p>Darsda o&#x27;tilgan so&#x27;zlarni takrorlab chiqing.</p></div>
+</section>
+  </main>
+<nav class="tabbar" aria-label="Ana bölümler">
+  <a href="../../" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>
+    <span>Ana sayfa</span>
+  </a>
+  <a href="../" class="tabbar__item is-active" aria-current="page">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>
+    <span>Program</span>
+  </a>
+  <a href="../../materiallar/" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2"/></svg>
+    <span>Materyaller</span>
+  </a>
+  <a href="../../vazifa/" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+    <span>Ödev</span>
+    <span class="tabbar__count" aria-label="1 yeni not">1</span>
+  </a>
+</nav>
+</body>
+</html>

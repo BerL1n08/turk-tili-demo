@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="uz" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../../../../../static/css/demo.css">
+<script src="../../../../../../static/js/demo.js" data-save="Bu demo, hech narsa saqlanmaydi." data-off="Bu bo&#x27;lim demoda yo&#x27;q." data-sample="Bu namuna natija. Haqiqiy saytda o&#x27;quvchining o&#x27;z javoblari tekshiriladi."></script>
+<title>Qo&#x27;shish O&#x27;quvchi | O&#x27;qituvchi paneli</title>
+<meta name="color-scheme" content="light dark" />
+<link rel="stylesheet" href="../../../../../../static/admin/css/base.css" >
+  <link rel="stylesheet" href="../../../../../../static/admin/css/dark_mode.css" >
+  <script src="../../../../../../static/admin/js/theme.js" ></script>
+<link rel="icon" href="../../../../../../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../../../static/admin-theme/teacher.css?v=1798266850">
+  <link rel="stylesheet" href="../../../../../../static/admin/css/widgets.css" >
+  <link rel="stylesheet" href="../../../../../../static/admin/css/forms.css" >
+<script src="../../../../../../static/admin-theme/teacher.js?v=1797448424" defer></script>
+<script src="../../../jsi18n/index.js" ></script>
+<script src="../../../../../../static/admin/js/vendor/jquery/jquery.js"></script>
+<script src="../../../../../../static/admin/js/jquery.init.js"></script>
+<script src="../../../../../../static/admin/js/core.js"></script>
+<script src="../../../../../../static/admin/js/admin/RelatedObjectLookups.js"></script>
+<script src="../../../../../../static/admin/js/actions.js"></script>
+<script src="../../../../../../static/admin/js/urlify.js"></script>
+<script src="../../../../../../static/admin/js/prepopulate.js"></script>
+<script src="../../../../../../static/admin/js/vendor/xregexp/xregexp.js"></script>
+  <link rel="stylesheet" href="../../../../../../static/admin/css/unusable_password_field.css" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../../../../static/admin/css/responsive.css" >
+<meta name="robots" content="NONE,NOARCHIVE">
+</head>
+<body class=" app-accounts model-student change-form"
+  data-admin-utc-offset="18000"
+  data-admin-server-timezone="Asia/Tashkent">
+<div class="demo-bar"><span>Demo</span><a href="../../../../../oquvchi/">O'quvchi sayti</a><a href="../../../../../../">Demodan chiqish</a></div>
+<a href="#content-start" class="skip-to-content-link">Asosiy qismga o'tish</a>
+<!-- Container -->
+<div id="container">
+    <!-- Header -->
+<header class="tp-top">
+  <a class="tp-brand" href="../../../">
+    <img src="../../../../../../static/favicon.svg" alt="" width="34" height="34">
+    <span>Turk tili</span>
+  </a>
+    <nav class="tp-pills" aria-label="Bo'limlar">
+        <a href="../../../" class="tp-pill">Boshqaruv</a>
+        <a href="../" class="tp-pill is-active" aria-current="page">O&#x27;quvchilar</a>
+        <a href="../../../lessons/lesson/" class="tp-pill">Darslar</a>
+        <a href="../../../materials/material/" class="tp-pill">Materiallar</a>
+        <a href="../../../homework/assignment/" class="tp-pill">Vazifalar</a>
+        <a href="../../../homework/submission/" class="tp-pill">Javoblar<span class="tp-count" aria-label="2 ta yangi javob">2</span></a>
+        <a href="../../../payments/monthlypayment/" class="tp-pill">To&#x27;lovlar</a>
+    </nav>
+    <div class="tp-actions">
+      <a class="tp-circle" href="../../../../../oquvchi/" title="O'quvchilar saytini ko'rish" aria-label="O'quvchilar saytini ko'rish"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a>
+      <a class="tp-circle" href="#" data-demo-off="Bu bo&#x27;lim demoda yo&#x27;q." title="Parolni o'zgartirish" aria-label="Parolni o'zgartirish"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M16 7l2 2"/></svg></a>
+      <button type="button" class="tp-circle tp-only-narrow" data-toggle-theme title="Kun / tun rejimi" aria-label="Kun / tun rejimi">
+        <span class="tp-when-light"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span><span class="tp-when-dark"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
+      </button>
+      <form method="post" data-demo-go="../../../../../../">
+        <input type="hidden" name="csrfmiddlewaretoken" value="demo">
+        <button type="submit" class="tp-circle" title="Chiqish" aria-label="Chiqish"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 16l-4-4 4-4M6 12h10"/></svg></button>
+      </form>
+    </div>
+    <div class="tp-user">
+      <span class="tp-avatar" aria-hidden="true">NK</span>
+      <span class="tp-user__text">
+        <strong>Nilufar Karimova</strong>
+        <small>O'qituvchi</small>
+      </span>
+    </div>
+    <aside class="tp-rail" aria-label="Tezkor menyu">
+      <div class="tp-rail__group" role="group" aria-label="Kun / tun rejimi">
+        <button type="button" class="tp-rail__btn" data-set-theme="light" title="Kunduzgi rejim" aria-label="Kunduzgi rejim"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <button type="button" class="tp-rail__btn" data-set-theme="dark" title="Tungi rejim" aria-label="Tungi rejim"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+      </div>
+      <div class="tp-rail__group">
+          <a href="../../../" class="tp-rail__btn" title="Boshqaruv" aria-label="Boshqaruv"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></a>
+          <a href="../" class="tp-rail__btn is-active" title="O&#x27;quvchilar" aria-label="O&#x27;quvchilar"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg></a>
+          <a href="../../../lessons/lesson/" class="tp-rail__btn" title="Darslar" aria-label="Darslar"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></a>
+          <a href="../../../materials/material/" class="tp-rail__btn" title="Materiallar" aria-label="Materiallar"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></a>
+          <a href="../../../homework/assignment/" class="tp-rail__btn" title="Vazifalar" aria-label="Vazifalar"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></a>
+          <a href="../../../homework/submission/" class="tp-rail__btn" title="Javoblar" aria-label="Javoblar"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l3-8h12l3 8v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 13h5l1.5 2.5h5L16 13h5"/></svg><span class="tp-count" aria-label="2 ta yangi javob">2</span></a>
+          <a href="../../../payments/monthlypayment/" class="tp-rail__btn" title="To&#x27;lovlar" aria-label="To&#x27;lovlar"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M3 10h18M16 15h2"/><path d="M6 6l9-3 1 3"/></svg></a>
+      </div>
+      <div class="tp-rail__group">
+        <form method="post" data-demo-go="../../../../../../">
+          <input type="hidden" name="csrfmiddlewaretoken" value="demo">
+          <button type="submit" class="tp-rail__btn" title="Chiqish" aria-label="Chiqish"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 16l-4-4 4-4M6 12h10"/></svg></button>
+        </form>
+      </div>
+    </aside>
+</header>
+    <!-- END Header -->
+      <nav aria-label="Yo'l">
+<ol class="breadcrumbs">
+<li><a href="../../../">Bosh sahifa</a></li>
+<li><a href="../../">O&#x27;quvchilar</a></li>
+<li><a href="../">O&#x27;quvchilar</a></li>
+<li aria-current="page">O&#x27;quvchi qo'shish</li>
+</ol>
+      </nav>
+    <div class="main" id="main">
+      <main id="content-start" class="content" tabindex="-1">
+        <!-- Content -->
+        <div id="content" class="colM">
+          <div class="titles-and-tools">
+            <div class="titles">
+              <h1>Qo&#x27;shish O&#x27;quvchi</h1>
+            </div>
+          </div>
+          <div id="content-main">
+<form method="post" id="student_form" novalidate><input type="hidden" name="csrfmiddlewaretoken" value="demo">
+    <p>After you’ve created a user, you’ll be able to edit more user options.</p>
+<div>
+  <fieldset class="module aligned wide">
+        <div class="form-row field-username">
+                <div class="flex-container">
+                        <label class="required" for="id_username">ID (login):</label>
+                        <div class="help" id="id_username_helptext">
+                            <div>O'quvchi shu ID bilan kiradi. Masalan: 1001</div>
+                        </div>
+                            <input type="text" name="username" class="vTextField" maxlength="150" autocapitalize="none" autocomplete="username" autofocus required aria-describedby="id_username_helptext" id="id_username">
+                </div>
+        </div>
+        <div class="form-row field-first_name">
+                <div class="flex-container">
+                        <label for="id_first_name">Ism:</label>
+                            <input type="text" name="first_name" class="vTextField" maxlength="150" id="id_first_name">
+                </div>
+        </div>
+        <div class="form-row field-last_name">
+                <div class="flex-container">
+                        <label for="id_last_name">Familiya:</label>
+                            <input type="text" name="last_name" class="vTextField" maxlength="150" id="id_last_name">
+                </div>
+        </div>
+        <div class="form-row field-phone">
+                <div class="flex-container">
+                        <label for="id_phone">Telefon:</label>
+                            <input type="text" name="phone" class="vTextField" maxlength="32" id="id_phone">
+                </div>
+        </div>
+        <div class="form-row field-password1">
+                <div class="flex-container">
+                        <label for="id_password1">Parol:</label>
+                        <div class="help" id="id_password1_helptext">
+                            <div><ul><li>Your password can’t be too similar to your other personal information.</li><li>Your password must contain at least 6 characters.</li><li>Your password can’t be entirely numeric.</li></ul></div>
+                        </div>
+                            <input type="password" name="password1" autocomplete="new-password" aria-describedby="id_password1_helptext" id="id_password1">
+                </div>
+        </div>
+        <div class="form-row field-password2">
+                <div class="flex-container">
+                        <label for="id_password2">Parolni tasdiqlash:</label>
+                        <div class="help" id="id_password2_helptext">
+                            <div>Tekshirish uchun avvalgi parolni kiriting..</div>
+                        </div>
+                            <input type="password" name="password2" autocomplete="new-password" aria-describedby="id_password2_helptext" id="id_password2">
+                </div>
+        </div>
+</fieldset>
+<div class="submit-row">
+<input type="submit" value="Saqlash" class="default" name="_save">
+<input type="submit" value="Saqlab, yana qo'shish" name="_addanother">
+<input type="submit" value="Saqlab, tahrirlashni davom ettirish" name="_continue">
+</div>
+    <script id="django-admin-form-add-constants"
+            src="../../../../../../static/admin/js/change_form.js"
+                data-model-name="student"
+            async>
+    </script>
+<script id="django-admin-prepopulated-fields-constants"
+        src="../../../../../../static/admin/js/prepopulate_init.js"
+        data-prepopulated-fields="[]"
+        >
+</script>
+</div>
+</form></div>
+          <br class="clear">
+        </div>
+        <!-- END Content -->
+      </main>
+    </div>
+    <footer id="footer"></footer>
+</div>
+<!-- END Container -->
+<!-- SVGs -->
+<svg xmlns="http://www.w3.org/2000/svg" class="base-svgs">
+  <symbol viewBox="0 0 24 24" id="icon-auto"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm0-2V4a8 8 0 1 0 0 16z"/></symbol>
+  <symbol viewBox="0 0 24 24" id="icon-moon"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M10 7a7 7 0 0 0 12 4.9v.1c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2h.1A6.979 6.979 0 0 0 10 7zm-6 5a8 8 0 0 0 15.062 3.762A9 9 0 0 1 8.238 4.938 7.999 7.999 0 0 0 4 12z"/></symbol>
+  <symbol viewBox="0 0 24 24" id="icon-sun"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12zm0-2a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM11 1h2v3h-2V1zm0 19h2v3h-2v-3zM3.515 4.929l1.414-1.414L7.05 5.636 5.636 7.05 3.515 4.93zM16.95 18.364l1.414-1.414 2.121 2.121-1.414 1.414-2.121-2.121zm2.121-14.85l1.414 1.415-2.121 2.121-1.414-1.414 2.121-2.121zM5.636 16.95l1.414 1.414-2.121 2.121-1.414-1.414 2.121-2.121zM23 11v2h-3v-2h3zM4 11v2H1v-2h3z"/></symbol>
+</svg>
+<!-- END SVGs -->
+</body>
+</html>

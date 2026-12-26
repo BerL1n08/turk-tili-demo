@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../../../../../static/css/demo.css">
+<script src="../../../../../../static/js/demo.js" data-save="Bu bir demo, hiçbir şey kaydedilmez." data-off="Bu bölüm demoda yok." data-sample="Bu örnek bir sonuçtur. Gerçek sitede öğrencinin kendi cevapları değerlendirilir."></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#E30A17">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <title>Kelime alıştırması — Türkçe dersleri</title>
+  <link rel="icon" href="../../../../../../static/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../../../../../static/icons/icon-180.png?v=1798266645">
+  <meta name="apple-mobile-web-app-title" content="Turk tili">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../../../../static/css/app.css?v=1798286369">
+  <script src="../../../../../../static/js/app.js?v=1798286579" defer></script>
+</head>
+<body class="">
+<div class="demo-bar"><span>Demo</span><a href="../../../../../oqituvchi/admin/">Öğretmen paneli</a><a href="../../../../../../">Demodan çık</a></div>
+  <div class="topbar" aria-hidden="true"></div>
+  <div class="blob" aria-hidden="true"></div>
+  <main class="page ">
+<a class="back" href="../../../materiallar/2/">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+  Oila a&#x27;zolari
+</a>
+<header class="page__head">
+  <p class="eyebrow eyebrow--muted">Kelime alıştırması</p>
+  <h1 class="h1 h1--sm">Oila a&#x27;zolari</h1>
+</header>
+  <p class="muted">0 / 9 kelime öğrenildi</p>
+  <noscript><p class="form__error">Alıştırma için JavaScript açık olmalı.</p></noscript>
+  <div class="fc" data-fc data-save-url="/lugat/saqlash/" data-csrf="demo"
+       data-msg-error="Kaydedilemedi — internet bağlantınızı kontrol edin" hidden>
+    <div class="fc__progress" aria-hidden="true"><span data-fc-bar></span></div>
+    <p class="fc__count" data-fc-count></p>
+    <div class="fc__play" data-fc-play>
+      <button type="button" class="fc__card" data-fc-card>
+        <span class="fc__word" lang="tr" data-fc-word></span>
+        <span class="fc__answer" lang="uz" data-fc-answer aria-live="polite" hidden></span>
+        <span class="fc__hint" data-fc-hint>Çevirisini gör</span>
+      </button>
+      <div class="fc__choices" data-fc-choices>
+        <button type="button" class="btn btn--ghost" data-fc-no>Bilemedim</button>
+        <button type="button" class="btn btn--primary" data-fc-yes>Bildim</button>
+      </div>
+      <p class="form__error" data-fc-error role="alert"></p>
+    </div>
+    <div class="fc__done" data-fc-done tabindex="-1" hidden>
+      <p class="fc__done-title">Alıştırma bitti!</p>
+      <p class="muted" data-fc-perfect hidden>Hepsini ilk denemede bildiniz!</p>
+      <div data-fc-hard hidden>
+        <h2 class="section__title">Zorlandığınız kelimeler</h2>
+        <dl class="vocab" data-fc-hard-list></dl>
+      </div>
+      <div class="actions">
+        <a class="btn btn--primary" href="../">Tekrar çalış</a>
+        <a class="btn btn--ghost" href="./">Hepsini tekrarla</a>
+      </div>
+    </div>
+  </div>
+  <script id="fc-cards" type="application/json">[{"tr": "anne", "uz": "ona"}, {"tr": "karde\u015f", "uz": "uka, singil"}, {"tr": "baba", "uz": "ota"}, {"tr": "teyze", "uz": "xola"}, {"tr": "amca", "uz": "amaki"}, {"tr": "a\u011fabey", "uz": "aka"}, {"tr": "nine", "uz": "buvi"}, {"tr": "dede", "uz": "bobo"}, {"tr": "abla", "uz": "opa"}]</script>
+  <script src="../../../../../../static/js/flashcards.js?v=1798266593" defer></script>
+  </main>
+<nav class="tabbar" aria-label="Ana bölümler">
+  <a href="../../../" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>
+    <span>Ana sayfa</span>
+  </a>
+  <a href="../../../jadval/" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>
+    <span>Program</span>
+  </a>
+  <a href="../../../materiallar/" class="tabbar__item is-active" aria-current="page">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2"/></svg>
+    <span>Materyaller</span>
+  </a>
+  <a href="../../../vazifa/" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+    <span>Ödev</span>
+    <span class="tabbar__count" aria-label="1 yeni not">1</span>
+  </a>
+</nav>
+</body>
+</html>

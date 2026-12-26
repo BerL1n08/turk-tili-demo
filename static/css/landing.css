@@ -1,0 +1,78 @@
+/* Ochiq tanishtiruv sahifasi (templates/core/landing.html). Ranglar va tugmalar app.css'dan olinadi. */
+.lp { overflow-x: hidden; }
+.lp-wrap { width: 100%; max-width: 1160px; margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
+
+.lp-hero { position: relative; isolation: isolate; overflow: hidden; background: #E30A17; color: #fff; }
+.lp-hero::before {
+  content: ""; position: absolute; z-index: -1; width: 400px; height: 400px; right: -190px; top: -150px;
+  border-radius: 50%; background: var(--red-dark);
+}
+
+.lp-top { display: flex; align-items: center; gap: 14px; padding-top: 18px; padding-bottom: 18px; }
+.lp-top .prefs { margin: 0; gap: 12px; }
+.lp-brand { display: flex; align-items: center; gap: 12px; margin-right: auto; min-height: 44px; font-size: 18px; font-weight: 700; text-decoration: none; }
+.lp-brand img { border-radius: 10px; }
+.lp-login {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 22px;
+  background: #fff; color: #B5060F; font-weight: 700; text-decoration: none; white-space: nowrap;
+}
+.lp-login:hover { background: #FDE4E6; }
+.lp-hero :focus-visible, .lp-foot :focus-visible { outline-color: #fff; }
+
+.lp-intro { display: grid; gap: 44px; padding-top: 36px; }
+.lp-title { margin: 0 0 18px; max-width: 11ch; font-size: clamp(42px, 7.2vw, 80px); font-weight: 800; letter-spacing: -0.045em; line-height: .98; text-wrap: balance; }
+.lp-lead { margin: 0 0 28px; max-width: 46ch; font-size: 19px; line-height: 1.5; }
+.lp-cta { display: grid; gap: 12px; max-width: 420px; }
+.lp-btn-solid { min-height: 58px; font-size: 18px; background: #fff; color: #B5060F; }
+.lp-btn-solid:hover { background: #FDE4E6; }
+.lp-note { margin: 18px 0 0; max-width: 46ch; font-size: 15px; }
+.lp-note a { font-weight: 700; }
+
+/* Telefon: ichida haqiqiy demo sahifa (390x720) */
+.lp-phone { --s: .74; justify-self: center; align-self: end; height: calc(720px * var(--s) + 10px); overflow: hidden; }
+.lp-phone__screen {
+  position: relative; width: calc(390px * var(--s) + 20px); height: calc(720px * var(--s) + 20px);
+  border: 10px solid #1F2937; border-radius: 46px 46px 0 0; background: var(--bg); overflow: hidden;
+}
+.lp-phone iframe { width: 390px; height: 720px; border: 0; transform: scale(var(--s)); transform-origin: 0 0; }
+
+.lp-section { padding-top: 88px; }
+.lp-h2 { margin: 0 0 12px; font-size: clamp(30px, 4.4vw, 46px); font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; }
+.lp-text { margin: 0 0 28px; max-width: 58ch; font-size: 18px; color: var(--text-2); }
+
+/* Oyna: 1280x800 demo ekran kengligiga moslab kichraytiriladi (static/js/landing.js) */
+.lp-window { position: relative; aspect-ratio: 1280 / 800; overflow: hidden; border: 1px solid var(--line-strong); border-radius: 18px; background: var(--surface); }
+.lp-window iframe { width: 1280px; height: 800px; border: 0; transform-origin: 0 0; }
+
+/* Telefonda iframe sahifa surilishini ushlab qoladi, shuning uchun u rasmdek: bosilsa demo to'liq ochiladi */
+.lp-cover { position: absolute; inset: 0; }
+
+.lp-flow { list-style: none; counter-reset: step; margin: 0; padding: 0; }
+.lp-flow__head { display: none; }
+.lp-flow li { counter-increment: step; position: relative; display: grid; gap: 14px; padding: 24px 0 24px 56px; border-top: 1px solid var(--line); }
+.lp-flow li::before { content: counter(step); position: absolute; left: 0; top: 18px; font-size: 34px; font-weight: 800; letter-spacing: -0.04em; line-height: 1.1; color: var(--red-text); }
+.lp-flow p { margin: 0; font-size: 18px; max-width: 42ch; }
+.lp-flow p::before { content: attr(data-who); display: block; margin-bottom: 2px; font-size: 14px; font-weight: 700; color: var(--text-2); }
+
+.lp-foot { margin-top: 96px; background: #B5060F; color: #fff; }
+.lp-foot__in { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: 32px; padding-bottom: 32px; }
+.lp-foot__title { margin: 0; font-size: 18px; font-weight: 600; }
+
+@media (max-width: 560px) {
+  .lp-brand span { display: none; }
+  .lp-top { gap: 10px; }
+  .lp-login { padding: 0 18px; }
+}
+@media (min-width: 900px) {
+  .lp-hero::before { width: 760px; height: 760px; right: -240px; top: -120px; }
+  .lp-intro { grid-template-columns: 1fr auto; gap: 64px; padding-top: 28px; }
+  .lp-intro__text { align-self: center; padding-bottom: 64px; }
+  .lp-phone { --s: .82; margin-right: 40px; }
+  .lp-cover { display: none; }
+  .lp-section { padding-top: 120px; }
+  .lp-flow__head, .lp-flow li { grid-template-columns: 56px 1fr 1fr; gap: 0 40px; }
+  .lp-flow__head { display: grid; padding: 12px 0; font-weight: 700; color: var(--text-2); }
+  .lp-flow li { padding: 26px 0; }
+  .lp-flow li::before { position: static; }
+  .lp-flow p::before { display: none; }
+}

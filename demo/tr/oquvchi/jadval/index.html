@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../../../static/css/demo.css">
+<script src="../../../../static/js/demo.js" data-save="Bu bir demo, hiçbir şey kaydedilmez." data-off="Bu bölüm demoda yok." data-sample="Bu örnek bir sonuçtur. Gerçek sitede öğrencinin kendi cevapları değerlendirilir."></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#E30A17">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <title>Program — Türkçe dersleri</title>
+  <link rel="icon" href="../../../../static/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../../../static/icons/icon-180.png?v=1798266645">
+  <meta name="apple-mobile-web-app-title" content="Turk tili">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../../static/css/app.css?v=1798286369">
+  <script src="../../../../static/js/app.js?v=1798286579" defer></script>
+</head>
+<body class="">
+<div class="demo-bar"><span>Demo</span><a href="../../../oqituvchi/admin/">Öğretmen paneli</a><a href="../../../../">Demodan çık</a></div>
+  <div class="topbar" aria-hidden="true"></div>
+  <div class="blob" aria-hidden="true"></div>
+  <main class="page ">
+<header class="page__head schedule-head">
+  <h1 class="h1">Program</h1>
+  <details class="cal">
+    <summary class="cal__toggle" aria-label="Takvim" title="Takvim">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h2M12 14h2M16 14h.01M8 17h2M12 17h2"/></svg>
+    </summary>
+    <div class="cal__panel">
+      <div class="cal__nav">
+        <a class="cal__arrow" href="oy-2026-11/" aria-label="Önceki ay">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+        </a>
+        <span class="cal__month">Aralık 2026</span>
+        <a class="cal__arrow" href="oy-2027-01/" aria-label="Sonraki ay">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="cal__grid" role="grid">
+        <span class="cal__wd" role="columnheader">Pt</span><span class="cal__wd" role="columnheader">Sa</span><span class="cal__wd" role="columnheader">Ça</span><span class="cal__wd" role="columnheader">Pe</span><span class="cal__wd" role="columnheader">Cu</span><span class="cal__wd" role="columnheader">Ct</span><span class="cal__wd" role="columnheader">Pz</span>
+            <span class="cal__day cal__day--out" role="gridcell">30</span>
+            <span class="cal__day" role="gridcell">1</span>
+            <span class="cal__day" role="gridcell">2</span>
+            <span class="cal__day" role="gridcell">3</span>
+            <a class="cal__day cal__day--lesson"
+               href="sana-2026-12-04/" role="gridcell"
+               >4</a>
+            <span class="cal__day" role="gridcell">5</span>
+            <span class="cal__day" role="gridcell">6</span>
+            <span class="cal__day" role="gridcell">7</span>
+            <span class="cal__day" role="gridcell">8</span>
+            <span class="cal__day" role="gridcell">9</span>
+            <span class="cal__day" role="gridcell">10</span>
+            <span class="cal__day" role="gridcell">11</span>
+            <span class="cal__day" role="gridcell">12</span>
+            <span class="cal__day" role="gridcell">13</span>
+            <a class="cal__day cal__day--lesson"
+               href="sana-2026-12-14/" role="gridcell"
+               >14</a>
+            <span class="cal__day" role="gridcell">15</span>
+            <span class="cal__day" role="gridcell">16</span>
+            <span class="cal__day" role="gridcell">17</span>
+            <span class="cal__day" role="gridcell">18</span>
+            <span class="cal__day" role="gridcell">19</span>
+            <span class="cal__day" role="gridcell">20</span>
+            <span class="cal__day" role="gridcell">21</span>
+            <span class="cal__day" role="gridcell">22</span>
+            <span class="cal__day" role="gridcell">23</span>
+            <a class="cal__day cal__day--lesson"
+               href="sana-2026-12-24/" role="gridcell"
+               >24</a>
+            <span class="cal__day" role="gridcell">25</span>
+            <span class="cal__day cal__day--today" role="gridcell">26</span>
+            <a class="cal__day cal__day--lesson"
+               href="sana-2026-12-27/" role="gridcell"
+               >27</a>
+            <span class="cal__day" role="gridcell">28</span>
+            <span class="cal__day" role="gridcell">29</span>
+            <a class="cal__day cal__day--lesson"
+               href="sana-2026-12-30/" role="gridcell"
+               >30</a>
+            <span class="cal__day" role="gridcell">31</span>
+            <span class="cal__day cal__day--out" role="gridcell">1</span>
+            <span class="cal__day cal__day--out" role="gridcell">2</span>
+            <span class="cal__day cal__day--out" role="gridcell">3</span>
+      </div>
+      <p class="cal__hint"><span class="cal__dot" aria-hidden="true"></span>Ders olan günler</p>
+    </div>
+  </details>
+</header>
+<section class="section">
+  <h2 class="section__title">Yaklaşan dersler</h2>
+    <ul class="rows">
+<li>
+  <a class="row row--link" href="15/">
+    <span class="row__day">PAZ</span>
+    <div class="row__body">
+      <p class="row__title">Fe&#x27;llar: hozirgi zamon</p>
+      <p class="row__meta">
+        Yarın · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link" href="16/">
+    <span class="row__day">ÇAR</span>
+    <div class="row__body">
+      <p class="row__title">Restoranda buyurtma berish</p>
+      <p class="row__meta">
+        Çarşamba · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link" href="17/">
+    <span class="row__day">PAZ</span>
+    <div class="row__body">
+      <p class="row__title">O&#x27;tgan zamon</p>
+      <p class="row__meta">
+        Pazar, 3 Ocak · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link" href="18/">
+    <span class="row__day">ÇAR</span>
+    <div class="row__body">
+      <p class="row__title">Suhbat: dam olish kuni</p>
+      <p class="row__meta">
+        Çarşamba, 6 Ocak · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+    </ul>
+</section>
+<section class="section">
+  <h2 class="section__title">Geçmiş dersler</h2>
+  <ul class="rows">
+<li>
+  <a class="row row--link row--muted" href="14/">
+    <span class="row__day">PER</span>
+    <div class="row__body">
+      <p class="row__title">Mening oilam</p>
+      <p class="row__meta">
+        Perşembe, 24 Aralık · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link row--muted" href="13/">
+    <span class="row__day">PZT</span>
+    <div class="row__body">
+      <p class="row__title">Hozirgi zamon</p>
+      <p class="row__meta">
+        Pazartesi, 14 Aralık · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link row--muted" href="12/">
+    <span class="row__day">CUM</span>
+    <div class="row__body">
+      <p class="row__title">Kasblar</p>
+      <p class="row__meta">
+        Cuma, 4 Aralık · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link row--muted" href="11/">
+    <span class="row__day">SAL</span>
+    <div class="row__body">
+      <p class="row__title">Ovqatlar</p>
+      <p class="row__meta">
+        Salı, 24 Kasım · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link row--muted" href="10/">
+    <span class="row__day">CMT</span>
+    <div class="row__body">
+      <p class="row__title">Yo&#x27;l so&#x27;rash</p>
+      <p class="row__meta">
+        Cumartesi, 14 Kasım · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link row--muted" href="9/">
+    <span class="row__day">ÇAR</span>
+    <div class="row__body">
+      <p class="row__title">Bozorda</p>
+      <p class="row__meta">
+        Çarşamba, 4 Kasım · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link row--muted" href="8/">
+    <span class="row__day">PAZ</span>
+    <div class="row__body">
+      <p class="row__title">Kiyimlar</p>
+      <p class="row__meta">
+        Pazar, 25 Ekim · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link row--muted" href="7/">
+    <span class="row__day">PER</span>
+    <div class="row__body">
+      <p class="row__title">Uy va xonalar</p>
+      <p class="row__meta">
+        Perşembe, 15 Ekim · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link row--muted" href="6/">
+    <span class="row__day">PZT</span>
+    <div class="row__body">
+      <p class="row__title">Vaqtni aytish</p>
+      <p class="row__meta">
+        Pazartesi, 5 Ekim · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link row--muted" href="5/">
+    <span class="row__day">CUM</span>
+    <div class="row__body">
+      <p class="row__title">Kun va oylar</p>
+      <p class="row__meta">
+        Cuma, 25 Eylül · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link row--muted" href="4/">
+    <span class="row__day">SAL</span>
+    <div class="row__body">
+      <p class="row__title">Ranglar</p>
+      <p class="row__meta">
+        Salı, 15 Eylül · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link row--muted" href="3/">
+    <span class="row__day">CMT</span>
+    <div class="row__body">
+      <p class="row__title">Sonlar</p>
+      <p class="row__meta">
+        Cumartesi, 5 Eylül · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link row--muted" href="2/">
+    <span class="row__day">ÇAR</span>
+    <div class="row__body">
+      <p class="row__title">Alifbo va talaffuz</p>
+      <p class="row__meta">
+        Çarşamba, 26 Ağustos · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link row--muted" href="1/">
+    <span class="row__day">PAZ</span>
+    <div class="row__body">
+      <p class="row__title">Salomlashish</p>
+      <p class="row__meta">
+        Pazar, 16 Ağustos · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+  </ul>
+</section>
+  </main>
+<nav class="tabbar" aria-label="Ana bölümler">
+  <a href="../" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>
+    <span>Ana sayfa</span>
+  </a>
+  <a href="./" class="tabbar__item is-active" aria-current="page">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>
+    <span>Program</span>
+  </a>
+  <a href="../materiallar/" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2"/></svg>
+    <span>Materyaller</span>
+  </a>
+  <a href="../vazifa/" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+    <span>Ödev</span>
+    <span class="tabbar__count" aria-label="1 yeni not">1</span>
+  </a>
+</nav>
+</body>
+</html>

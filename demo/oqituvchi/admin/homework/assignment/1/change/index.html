@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="uz" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../../../../../../static/css/demo.css">
+<script src="../../../../../../../static/js/demo.js" data-save="Bu demo, hech narsa saqlanmaydi." data-off="Bu bo&#x27;lim demoda yo&#x27;q." data-sample="Bu namuna natija. Haqiqiy saytda o&#x27;quvchining o&#x27;z javoblari tekshiriladi."></script>
+<title>Alifboni yozing | Uy vazifani o&#x27;zgartirish | O&#x27;qituvchi paneli</title>
+<meta name="color-scheme" content="light dark" />
+<link rel="stylesheet" href="../../../../../../../static/admin/css/base.css" >
+  <link rel="stylesheet" href="../../../../../../../static/admin/css/dark_mode.css" >
+  <script src="../../../../../../../static/admin/js/theme.js" ></script>
+<link rel="icon" href="../../../../../../../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../../../../static/admin-theme/teacher.css?v=1798266850">
+  <link rel="stylesheet" href="../../../../../../../static/admin/css/widgets.css" >
+  <link rel="stylesheet" href="../../../../../../../static/admin/css/forms.css" >
+<script src="../../../../../../../static/admin-theme/teacher.js?v=1797448424" defer></script>
+<script src="../../../../jsi18n/index.js" ></script>
+<script src="../../../../../../../static/admin/js/vendor/jquery/jquery.js"></script>
+<script src="../../../../../../../static/admin/js/calendar.js"></script>
+<script src="../../../../../../../static/admin/js/jquery.init.js"></script>
+<script src="../../../../../../../static/admin/js/admin/DateTimeShortcuts.js"></script>
+<script src="../../../../../../../static/admin/js/core.js"></script>
+<script src="../../../../../../../static/admin/js/inlines.js"></script>
+<script src="../../../../../../../static/admin/js/admin/RelatedObjectLookups.js"></script>
+<script src="../../../../../../../static/admin/js/SelectBox.js"></script>
+<script src="../../../../../../../static/admin/js/actions.js"></script>
+<script src="../../../../../../../static/admin/js/SelectFilter2.js"></script>
+<script src="../../../../../../../static/admin/js/urlify.js"></script>
+<script src="../../../../../../../static/admin/js/prepopulate.js"></script>
+<script src="../../../../../../../static/admin/js/vendor/xregexp/xregexp.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../../../../../../static/admin/css/responsive.css" >
+<meta name="robots" content="NONE,NOARCHIVE">
+</head>
+<body class=" app-homework model-assignment change-form"
+  data-admin-utc-offset="18000"
+  data-admin-server-timezone="Asia/Tashkent">
+<div class="demo-bar"><span>Demo</span><a href="../../../../../../oquvchi/">O'quvchi sayti</a><a href="../../../../../../../">Demodan chiqish</a></div>
+<a href="#content-start" class="skip-to-content-link">Asosiy qismga o'tish</a>
+<!-- Container -->
+<div id="container">
+    <!-- Header -->
+<header class="tp-top">
+  <a class="tp-brand" href="../../../../">
+    <img src="../../../../../../../static/favicon.svg" alt="" width="34" height="34">
+    <span>Turk tili</span>
+  </a>
+    <nav class="tp-pills" aria-label="Bo'limlar">
+        <a href="../../../../" class="tp-pill">Boshqaruv</a>
+        <a href="../../../../accounts/student/" class="tp-pill">O&#x27;quvchilar</a>
+        <a href="../../../../lessons/lesson/" class="tp-pill">Darslar</a>
+        <a href="../../../../materials/material/" class="tp-pill">Materiallar</a>
+        <a href="../../" class="tp-pill is-active" aria-current="page">Vazifalar</a>
+        <a href="../../../submission/" class="tp-pill">Javoblar<span class="tp-count" aria-label="2 ta yangi javob">2</span></a>
+        <a href="../../../../payments/monthlypayment/" class="tp-pill">To&#x27;lovlar</a>
+    </nav>
+    <div class="tp-actions">
+      <a class="tp-circle" href="../../../../../../oquvchi/" title="O'quvchilar saytini ko'rish" aria-label="O'quvchilar saytini ko'rish"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a>
+      <a class="tp-circle" href="#" data-demo-off="Bu bo&#x27;lim demoda yo&#x27;q." title="Parolni o'zgartirish" aria-label="Parolni o'zgartirish"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M16 7l2 2"/></svg></a>
+      <button type="button" class="tp-circle tp-only-narrow" data-toggle-theme title="Kun / tun rejimi" aria-label="Kun / tun rejimi">
+        <span class="tp-when-light"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span><span class="tp-when-dark"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
+      </button>
+      <form method="post" data-demo-go="../../../../../../../">
+        <input type="hidden" name="csrfmiddlewaretoken" value="demo">
+        <button type="submit" class="tp-circle" title="Chiqish" aria-label="Chiqish"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 16l-4-4 4-4M6 12h10"/></svg></button>
+      </form>
+    </div>
+    <div class="tp-user">
+      <span class="tp-avatar" aria-hidden="true">NK</span>
+      <span class="tp-user__text">
+        <strong>Nilufar Karimova</strong>
+        <small>O'qituvchi</small>
+      </span>
+    </div>
+    <aside class="tp-rail" aria-label="Tezkor menyu">
+      <div class="tp-rail__group" role="group" aria-label="Kun / tun rejimi">
+        <button type="button" class="tp-rail__btn" data-set-theme="light" title="Kunduzgi rejim" aria-label="Kunduzgi rejim"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <button type="button" class="tp-rail__btn" data-set-theme="dark" title="Tungi rejim" aria-label="Tungi rejim"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+      </div>
+      <div class="tp-rail__group">
+          <a href="../../../../" class="tp-rail__btn" title="Boshqaruv" aria-label="Boshqaruv"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></a>
+          <a href="../../../../accounts/student/" class="tp-rail__btn" title="O&#x27;quvchilar" aria-label="O&#x27;quvchilar"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg></a>
+          <a href="../../../../lessons/lesson/" class="tp-rail__btn" title="Darslar" aria-label="Darslar"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></a>
+          <a href="../../../../materials/material/" class="tp-rail__btn" title="Materiallar" aria-label="Materiallar"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></a>
+          <a href="../../" class="tp-rail__btn is-active" title="Vazifalar" aria-label="Vazifalar"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></a>
+          <a href="../../../submission/" class="tp-rail__btn" title="Javoblar" aria-label="Javoblar"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l3-8h12l3 8v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 13h5l1.5 2.5h5L16 13h5"/></svg><span class="tp-count" aria-label="2 ta yangi javob">2</span></a>
+          <a href="../../../../payments/monthlypayment/" class="tp-rail__btn" title="To&#x27;lovlar" aria-label="To&#x27;lovlar"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M3 10h18M16 15h2"/><path d="M6 6l9-3 1 3"/></svg></a>
+      </div>
+      <div class="tp-rail__group">
+        <form method="post" data-demo-go="../../../../../../../">
+          <input type="hidden" name="csrfmiddlewaretoken" value="demo">
+          <button type="submit" class="tp-rail__btn" title="Chiqish" aria-label="Chiqish"><svg class="tp-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 16l-4-4 4-4M6 12h10"/></svg></button>
+        </form>
+      </div>
+    </aside>
+</header>
+    <!-- END Header -->
+      <nav aria-label="Yo'l">
+<ol class="breadcrumbs">
+<li><a href="../../../../">Bosh sahifa</a></li>
+<li><a href="../../../">Uy vazifa</a></li>
+<li><a href="../../">Uy vazifalar</a></li>
+<li aria-current="page">Alifboni yozing</li>
+</ol>
+      </nav>
+    <div class="main" id="main">
+      <main id="content-start" class="content" tabindex="-1">
+        <!-- Content -->
+        <div id="content" class="colM">
+          <div class="titles-and-tools">
+            <div class="titles">
+              <h1>Uy vazifani o&#x27;zgartirish</h1>
+              <h2>Alifboni yozing</h2>
+            </div>
+  <ul class="object-tools">
+<li>
+    <a href="#" data-demo-off="Bu bo&#x27;lim demoda yo&#x27;q." class="historylink">Tarix</a>
+</li>
+  </ul>
+          </div>
+          <div id="content-main">
+<form enctype="multipart/form-data" method="post" id="assignment_form" novalidate><input type="hidden" name="csrfmiddlewaretoken" value="demo">
+<div>
+  <fieldset class="module aligned ">
+        <div class="form-row field-title">
+                <div class="flex-container">
+                        <label class="required" for="id_title">Vazifa nomi:</label>
+                            <input type="text" name="title" value="Alifboni yozing" class="vTextField" maxlength="200" required id="id_title">
+                </div>
+        </div>
+        <div class="form-row field-description">
+                <div class="flex-container">
+                        <label for="id_description">Topshiriq matni:</label>
+                            <textarea name="description" cols="40" rows="10" class="vLargeTextField" id="id_description">
+</textarea>
+                </div>
+        </div>
+        <div class="form-row field-due_date">
+                <div class="flex-container">
+                        <label for="id_due_date">Muddati (shu kun oxirigacha):</label>
+                            <p class="date">
+  <input type="text" name="due_date" value="13.09.2026" class="vDateField" size="10" id="id_due_date" aria-describedby="id_due_date_timezone_warning_helptext">
+</p>
+                </div>
+        </div>
+        <div class="form-row field-file">
+                <fieldset aria-describedby="id_file_helptext"><legend>Ilova fayl:</legend>
+                <div class="flex-container">
+                        <div class="help" id="id_file_helptext">
+                            <div>Ixtiyoriy: mashq varag'i, audio va h.k. 20 MB gacha.</div>
+                        </div>
+                            <input type="file" name="file" id="id_file">
+                </div>
+                </fieldset>
+        </div>
+        <div class="form-row field-lesson">
+                <div class="flex-container">
+                        <label for="id_lesson">Dars:</label>
+                        <div class="help" id="id_lesson_helptext">
+                            <div>Ixtiyoriy: tanlansa, vazifa shu darsning sahifasida ham ko'rinadi.</div>
+                        </div>
+                            <div class="related-widget-wrapper" data-model-ref="lesson">
+    <select name="lesson" data-context="available-source" aria-describedby="id_lesson_helptext" id="id_lesson">
+  <option value="" selected>— Amalni tanlang —</option>
+  <option value="18">Suhbat: dam olish kuni — 06.01.2027 19:00</option>
+  <option value="17">O&#x27;tgan zamon — 03.01.2027 19:00</option>
+  <option value="16">Restoranda buyurtma berish — 30.12.2026 19:00</option>
+  <option value="15">Fe&#x27;llar: hozirgi zamon — 27.12.2026 19:00</option>
+  <option value="14">Mening oilam — 24.12.2026 19:00</option>
+  <option value="13">Hozirgi zamon — 14.12.2026 19:00</option>
+  <option value="12">Kasblar — 04.12.2026 19:00</option>
+  <option value="11">Ovqatlar — 24.11.2026 19:00</option>
+  <option value="10">Yo&#x27;l so&#x27;rash — 14.11.2026 19:00</option>
+  <option value="9">Bozorda — 04.11.2026 19:00</option>
+  <option value="8">Kiyimlar — 25.10.2026 19:00</option>
+  <option value="7">Uy va xonalar — 15.10.2026 19:00</option>
+  <option value="6">Vaqtni aytish — 05.10.2026 19:00</option>
+  <option value="5">Kun va oylar — 25.09.2026 19:00</option>
+  <option value="4">Ranglar — 15.09.2026 19:00</option>
+  <option value="3">Sonlar — 05.09.2026 19:00</option>
+  <option value="2">Alifbo va talaffuz — 26.08.2026 19:00</option>
+  <option value="1">Salomlashish — 16.08.2026 19:00</option>
+</select>
+</div>
+                </div>
+        </div>
+        <div class="form-row field-students">
+                <fieldset aria-describedby="id_students_helptext"><legend>O&#x27;quvchilar:</legend>
+                <div class="flex-container">
+                        <div class="help" id="id_students_helptext">
+                            <div>Hech kim tanlanmasa — vazifa hamma o'quvchiga beriladi. Bir nechtasini tanlash uchun Ctrl (Mac'da Command) tugmasini bosib turing.</div>
+                        </div>
+                            <div class="related-widget-wrapper" >
+    <select name="students" data-context="available-source" id="id_students" multiple class="selectfilter" data-field-name="O&#x27;quvchilar" data-is-stacked="0">
+  <option value="2">Aziza Rahimova (1001)</option>
+  <option value="3">Bekzod Tursunov (1002)</option>
+  <option value="4">Malika Yusupova (1003)</option>
+  <option value="5">Jasur Olimov (1004)</option>
+</select>
+</div>
+                </div>
+                </fieldset>
+        </div>
+</fieldset>
+<div class="js-inline-admin-formset inline-group"
+     id="quiz-group"
+     data-inline-type="stacked"
+     data-inline-formset="{&quot;name&quot;: &quot;#quiz&quot;, &quot;options&quot;: {&quot;prefix&quot;: &quot;quiz&quot;, &quot;addText&quot;: &quot;Boshqa Test (ixtiyoriy) qo\u2018shish&quot;, &quot;deleteText&quot;: &quot;O&#x27;chirish&quot;}}">
+<fieldset class="module " aria-labelledby="quiz-heading">
+  <h2 id="quiz-heading" class="inline-heading">
+    Test (ixtiyoriy)
+  </h2>
+<input type="hidden" name="quiz-TOTAL_FORMS" value="1" id="id_quiz-TOTAL_FORMS"><input type="hidden" name="quiz-INITIAL_FORMS" value="0" id="id_quiz-INITIAL_FORMS"><input type="hidden" name="quiz-MIN_NUM_FORMS" value="0" id="id_quiz-MIN_NUM_FORMS"><input type="hidden" name="quiz-MAX_NUM_FORMS" value="1" id="id_quiz-MAX_NUM_FORMS">
+<div class="inline-related" id="quiz-0">
+  <h3><b>Test (ixtiyoriy):</b> <span class="inline_label">#1</span>
+  </h3>
+      <fieldset class="module aligned ">
+        <div class="form-row field-source_file">
+                <fieldset aria-describedby="id_quiz-0-source_file_helptext"><legend>Test fayli (Word yoki PDF):</legend>
+                <div class="flex-container">
+                        <div class="help" id="id_quiz-0-source_file_helptext">
+                            <div>Savollar va javoblar shu fayldan avtomatik olinadi. O'quvchilarga bu fayl ko'rsatilmaydi.</div>
+                        </div>
+                            <input type="file" name="quiz-0-source_file" id="id_quiz-0-source_file">
+                </div>
+                </fieldset>
+        </div>
+        <div class="form-row field-time_limit_minutes">
+                <div class="flex-container">
+                        <label for="id_quiz-0-time_limit_minutes">Vaqt (daqiqa):</label>
+                        <div class="help" id="id_quiz-0-time_limit_minutes_helptext">
+                            <div>O'quvchi testni boshlagandan keyin shuncha daqiqa beriladi. Bo'sh — taymersiz.</div>
+                        </div>
+                            <input type="number" name="quiz-0-time_limit_minutes" class="vIntegerField" min="0" aria-describedby="id_quiz-0-time_limit_minutes_helptext" id="id_quiz-0-time_limit_minutes">
+                </div>
+        </div>
+        <div class="form-row field-summary">
+                <div class="flex-container">
+                        <label>Savollar:</label>
+                            <div class="readonly">Faylni yuklab saqlang — savollar avtomatik ajratiladi.</div>
+                </div>
+        </div>
+</fieldset>
+  <input type="hidden" name="quiz-0-id" id="id_quiz-0-id">
+  <input type="hidden" name="quiz-0-assignment" value="1" id="id_quiz-0-assignment">
+</div><div class="inline-related empty-form last-related" id="quiz-empty">
+  <h3><b>Test (ixtiyoriy):</b> <span class="inline_label">#2</span>
+  </h3>
+      <fieldset class="module aligned ">
+        <div class="form-row field-source_file">
+                <fieldset aria-describedby="id_quiz-__prefix__-source_file_helptext"><legend>Test fayli (Word yoki PDF):</legend>
+                <div class="flex-container">
+                        <div class="help" id="id_quiz-__prefix__-source_file_helptext">
+                            <div>Savollar va javoblar shu fayldan avtomatik olinadi. O'quvchilarga bu fayl ko'rsatilmaydi.</div>
+                        </div>
+                            <input type="file" name="quiz-__prefix__-source_file" id="id_quiz-__prefix__-source_file">
+                </div>
+                </fieldset>
+        </div>
+        <div class="form-row field-time_limit_minutes">
+                <div class="flex-container">
+                        <label for="id_quiz-__prefix__-time_limit_minutes">Vaqt (daqiqa):</label>
+                        <div class="help" id="id_quiz-__prefix__-time_limit_minutes_helptext">
+                            <div>O'quvchi testni boshlagandan keyin shuncha daqiqa beriladi. Bo'sh — taymersiz.</div>
+                        </div>
+                            <input type="number" name="quiz-__prefix__-time_limit_minutes" class="vIntegerField" min="0" aria-describedby="id_quiz-__prefix__-time_limit_minutes_helptext" id="id_quiz-__prefix__-time_limit_minutes">
+                </div>
+        </div>
+        <div class="form-row field-summary">
+                <div class="flex-container">
+                        <label>Savollar:</label>
+                            <div class="readonly">Faylni yuklab saqlang — savollar avtomatik ajratiladi.</div>
+                </div>
+        </div>
+</fieldset>
+  <input type="hidden" name="quiz-__prefix__-id" id="id_quiz-__prefix__-id">
+  <input type="hidden" name="quiz-__prefix__-assignment" value="1" id="id_quiz-__prefix__-assignment">
+</div>
+</fieldset>
+</div>
+<div class="submit-row">
+<input type="submit" value="Saqlash" class="default" name="_save">
+<input type="submit" value="Saqlab, yana qo'shish" name="_addanother">
+<input type="submit" value="Saqlab, tahrirlashni davom ettirish" name="_continue">
+    <a role="button" href="#" data-demo-off="Bu bo&#x27;lim demoda yo&#x27;q." class="deletelink">O'chirish</a>
+</div>
+    <script id="django-admin-form-add-constants"
+            src="../../../../../../../static/admin/js/change_form.js"
+            async>
+    </script>
+<script id="django-admin-prepopulated-fields-constants"
+        src="../../../../../../../static/admin/js/prepopulate_init.js"
+        data-prepopulated-fields="[]"
+        >
+</script>
+</div>
+</form></div>
+          <br class="clear">
+        </div>
+        <!-- END Content -->
+      </main>
+    </div>
+    <footer id="footer"></footer>
+</div>
+<!-- END Container -->
+<!-- SVGs -->
+<svg xmlns="http://www.w3.org/2000/svg" class="base-svgs">
+  <symbol viewBox="0 0 24 24" id="icon-auto"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm0-2V4a8 8 0 1 0 0 16z"/></symbol>
+  <symbol viewBox="0 0 24 24" id="icon-moon"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M10 7a7 7 0 0 0 12 4.9v.1c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2h.1A6.979 6.979 0 0 0 10 7zm-6 5a8 8 0 0 0 15.062 3.762A9 9 0 0 1 8.238 4.938 7.999 7.999 0 0 0 4 12z"/></symbol>
+  <symbol viewBox="0 0 24 24" id="icon-sun"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12zm0-2a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM11 1h2v3h-2V1zm0 19h2v3h-2v-3zM3.515 4.929l1.414-1.414L7.05 5.636 5.636 7.05 3.515 4.93zM16.95 18.364l1.414-1.414 2.121 2.121-1.414 1.414-2.121-2.121zm2.121-14.85l1.414 1.415-2.121 2.121-1.414-1.414 2.121-2.121zM5.636 16.95l1.414 1.414-2.121 2.121-1.414-1.414 2.121-2.121zM23 11v2h-3v-2h3zM4 11v2H1v-2h3z"/></symbol>
+</svg>
+<!-- END SVGs -->
+</body>
+</html>

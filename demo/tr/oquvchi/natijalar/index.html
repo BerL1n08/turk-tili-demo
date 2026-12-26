@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../../../static/css/demo.css">
+<script src="../../../../static/js/demo.js" data-save="Bu bir demo, hiçbir şey kaydedilmez." data-off="Bu bölüm demoda yok." data-sample="Bu örnek bir sonuçtur. Gerçek sitede öğrencinin kendi cevapları değerlendirilir."></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#E30A17">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <title>Sonuçlarım — Türkçe dersleri</title>
+  <link rel="icon" href="../../../../static/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../../../static/icons/icon-180.png?v=1798266645">
+  <meta name="apple-mobile-web-app-title" content="Turk tili">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../../static/css/app.css?v=1798286369">
+  <script src="../../../../static/js/app.js?v=1798286579" defer></script>
+</head>
+<body class="">
+<div class="demo-bar"><span>Demo</span><a href="../../../oqituvchi/admin/">Öğretmen paneli</a><a href="../../../../">Demodan çık</a></div>
+  <div class="topbar" aria-hidden="true"></div>
+  <div class="blob" aria-hidden="true"></div>
+  <main class="page ">
+<a class="back" href="../vazifa/">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+  Ödev
+</a>
+<header class="page__head"><h1 class="h1">Sonuçlarım</h1></header>
+<dl class="stats">
+  <div class="stats__main"><dt>Ortalama sonuç</dt><dd>84%</dd></div>
+  <div><dt>Kontrol edilen ödevler</dt><dd>9</dd></div>
+  <div><dt>Testler</dt><dd>0</dd></div>
+</dl>
+<section class="section">
+  <h2 class="section__title">Gelişim grafiği</h2>
+  <figure class="chart">
+    <div class="chart__plot">
+      <span class="chart__tick" style="bottom:100%">100%</span>
+      <span class="chart__tick" style="bottom:50%">50%</span>
+      <span class="chart__tick" style="bottom:0">0</span>
+      <div class="chart__bars">
+        <a class="chart__col" href="../vazifa/1/" aria-label="Alifboni yozing: 60%">
+          <span class="chart__bar" style="height:60%"></span>
+          <span class="chart__tip" aria-hidden="true"><b>60%</b> Alifboni yozing</span>
+        </a>
+        <a class="chart__col" href="../vazifa/2/" aria-label="Sonlar 1–20: 80%">
+          <span class="chart__bar" style="height:80%"></span>
+          <span class="chart__tip" aria-hidden="true"><b>80%</b> Sonlar 1–20</span>
+        </a>
+        <a class="chart__col" href="../vazifa/3/" aria-label="Ranglar bilan gaplar: 74%">
+          <span class="chart__bar" style="height:74%"></span>
+          <span class="chart__tip" aria-hidden="true"><b>74%</b> Ranglar bilan gaplar</span>
+        </a>
+        <a class="chart__col" href="../vazifa/4/" aria-label="Soat necha?: 80%">
+          <span class="chart__bar" style="height:80%"></span>
+          <span class="chart__tip" aria-hidden="true"><b>80%</b> Soat necha?</span>
+        </a>
+        <a class="chart__col" href="../vazifa/5/" aria-label="Mening xonam: 86%">
+          <span class="chart__bar" style="height:86%"></span>
+          <span class="chart__tip" aria-hidden="true"><b>86%</b> Mening xonam</span>
+        </a>
+        <a class="chart__col" href="../vazifa/6/" aria-label="Bozorda suhbat: 94%">
+          <span class="chart__bar" style="height:94%"></span>
+          <span class="chart__tip" aria-hidden="true"><b>94%</b> Bozorda suhbat</span>
+        </a>
+        <a class="chart__col" href="../vazifa/7/" aria-label="Yo&#x27;l so&#x27;rash: 86%">
+          <span class="chart__bar" style="height:86%"></span>
+          <span class="chart__tip" aria-hidden="true"><b>86%</b> Yo&#x27;l so&#x27;rash</span>
+        </a>
+        <a class="chart__col" href="../vazifa/8/" aria-label="Kasblar haqida: 100%">
+          <span class="chart__bar" style="height:100%"></span>
+          <span class="chart__tip" aria-hidden="true"><b>100%</b> Kasblar haqida</span>
+        </a>
+        <a class="chart__col" href="../vazifa/9/" aria-label="Bir kunim: 6 ta gap: 100%">
+          <span class="chart__bar" style="height:100%"><b class="chart__value">100%</b></span>
+          <span class="chart__tip" aria-hidden="true"><b>100%</b> Bir kunim: 6 ta gap</span>
+        </a>
+      </div>
+    </div>
+    <div class="chart__dates"><span>13 Eylül</span><span>25 Aralık</span></div>
+    <figcaption class="muted">Son 9 sonuç, yüzde olarak. 5 notu 100, 4 notu 80 puan sayılır.</figcaption>
+  </figure>
+</section>
+<section class="section">
+  <h2 class="section__title">Tüm notlar</h2>
+  <ul class="rows">
+    <li>
+      <a class="row row--link" href="../vazifa/9/">
+        <div class="row__body">
+          <p class="row__title">Bir kunim: 6 ta gap</p>
+          <p class="row__meta">Ödev · Dün</p>
+        </div>
+        <span class="badge">Yeni</span>
+        <span class="grade">5</span>
+      </a>
+    </li>
+    <li>
+      <a class="row row--link" href="../vazifa/8/">
+        <div class="row__body">
+          <p class="row__title">Kasblar haqida</p>
+          <p class="row__meta">Ödev · Pazar, 13 Aralık</p>
+        </div>
+        <span class="grade">5</span>
+      </a>
+    </li>
+    <li>
+      <a class="row row--link" href="../vazifa/7/">
+        <div class="row__body">
+          <p class="row__title">Yo&#x27;l so&#x27;rash</p>
+          <p class="row__meta">Ödev · Pazartesi, 30 Kasım</p>
+        </div>
+        <span class="grade">4+</span>
+      </a>
+    </li>
+    <li>
+      <a class="row row--link" href="../vazifa/6/">
+        <div class="row__body">
+          <p class="row__title">Bozorda suhbat</p>
+          <p class="row__meta">Ödev · Salı, 17 Kasım</p>
+        </div>
+        <span class="grade">5-</span>
+      </a>
+    </li>
+    <li>
+      <a class="row row--link" href="../vazifa/5/">
+        <div class="row__body">
+          <p class="row__title">Mening xonam</p>
+          <p class="row__meta">Ödev · Çarşamba, 4 Kasım</p>
+        </div>
+        <span class="grade">4+</span>
+      </a>
+    </li>
+    <li>
+      <a class="row row--link" href="../vazifa/4/">
+        <div class="row__body">
+          <p class="row__title">Soat necha?</p>
+          <p class="row__meta">Ödev · Perşembe, 22 Ekim</p>
+        </div>
+        <span class="grade">4</span>
+      </a>
+    </li>
+    <li>
+      <a class="row row--link" href="../vazifa/3/">
+        <div class="row__body">
+          <p class="row__title">Ranglar bilan gaplar</p>
+          <p class="row__meta">Ödev · Cuma, 9 Ekim</p>
+        </div>
+        <span class="grade">4-</span>
+      </a>
+    </li>
+    <li>
+      <a class="row row--link" href="../vazifa/2/">
+        <div class="row__body">
+          <p class="row__title">Sonlar 1–20</p>
+          <p class="row__meta">Ödev · Cumartesi, 26 Eylül</p>
+        </div>
+        <span class="grade">4</span>
+      </a>
+    </li>
+    <li>
+      <a class="row row--link" href="../vazifa/1/">
+        <div class="row__body">
+          <p class="row__title">Alifboni yozing</p>
+          <p class="row__meta">Ödev · Pazar, 13 Eylül</p>
+        </div>
+        <span class="grade">3</span>
+      </a>
+    </li>
+  </ul>
+</section>
+  </main>
+<nav class="tabbar" aria-label="Ana bölümler">
+  <a href="../" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>
+    <span>Ana sayfa</span>
+  </a>
+  <a href="../jadval/" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>
+    <span>Program</span>
+  </a>
+  <a href="../materiallar/" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2"/></svg>
+    <span>Materyaller</span>
+  </a>
+  <a href="../vazifa/" class="tabbar__item is-active" aria-current="page">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+    <span>Ödev</span>
+    <span class="tabbar__count" aria-label="1 yeni not">1</span>
+  </a>
+</nav>
+</body>
+</html>

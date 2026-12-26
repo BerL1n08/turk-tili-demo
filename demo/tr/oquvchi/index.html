@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../../static/css/demo.css">
+<script src="../../../static/js/demo.js" data-save="Bu bir demo, hiçbir şey kaydedilmez." data-off="Bu bölüm demoda yok." data-sample="Bu örnek bir sonuçtur. Gerçek sitede öğrencinin kendi cevapları değerlendirilir."></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#E30A17">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <title>Ana sayfa — Türkçe dersleri</title>
+  <link rel="icon" href="../../../static/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../../static/icons/icon-180.png?v=1798266645">
+  <meta name="apple-mobile-web-app-title" content="Turk tili">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../static/css/app.css?v=1798286369">
+  <script src="../../../static/js/app.js?v=1798286579" defer></script>
+</head>
+<body class="">
+<div class="demo-bar"><span>Demo</span><a href="../../oqituvchi/admin/">Öğretmen paneli</a><a href="../../../">Demodan çık</a></div>
+  <div class="topbar" aria-hidden="true"></div>
+  <div class="blob" aria-hidden="true"></div>
+  <main class="page page--wide">
+<div class="prefs">
+  <form class="lang-switch" method="post" aria-label="Dil" data-demo-uz="../../oquvchi/" data-demo-tr="./">
+    <input type="hidden" name="csrfmiddlewaretoken" value="demo">
+    <input type="hidden" name="next" value="/">
+    <button type="submit" name="language" value="uz" class="lang-switch__btn" lang="uz"
+             title="O'zbekcha">UZ</button>
+    <button type="submit" name="language" value="tr" class="lang-switch__btn is-active" lang="tr"
+            aria-current="true" title="Türkçe">TR</button>
+  </form>
+  <label class="theme-toggle" title="Gündüz / gece modu">
+    <input class="theme-toggle__input" type="checkbox" data-theme-toggle aria-label="Gece modu">
+    <span class="theme-toggle__track" aria-hidden="true"></span>
+    <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12,17c-2.76,0-5-2.24-5-5s2.24-5,5-5,5,2.24,5,5-2.24,5-5,5ZM13,0h-2V5h2V0Zm0,19h-2v5h2v-5ZM5,11H0v2H5v-2Zm19,0h-5v2h5v-2Zm-2.81-6.78l-1.41-1.41-3.54,3.54,1.41,1.41,3.54-3.54ZM7.76,17.66l-1.41-1.41-3.54,3.54,1.41,1.41,3.54-3.54Zm0-11.31l-3.54-3.54-1.41,1.41,3.54,3.54,1.41-1.41Zm13.44,13.44l-3.54-3.54-1.41,1.41,3.54,3.54,1.41-1.41Z"/></svg>
+    <svg class="theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.009,24A12.067,12.067,0,0,1,.075,10.725,12.121,12.121,0,0,1,10.1.152a13,13,0,0,1,5.03.206,2.5,2.5,0,0,1,1.8,1.8,2.47,2.47,0,0,1-.7,2.425c-4.559,4.168-4.165,10.645.807,14.412h0a2.5,2.5,0,0,1-.7,4.319A13.875,13.875,0,0,1,12.009,24Zm.074-22a10.776,10.776,0,0,0-1.675.127,10.1,10.1,0,0,0-8.344,8.8A9.928,9.928,0,0,0,4.581,18.7a10.473,10.473,0,0,0,11.093,2.734.5.5,0,0,0,.138-.856h0C9.883,16.1,9.417,8.087,14.865,3.124a.459.459,0,0,0,.127-.465.491.491,0,0,0-.356-.362A10.68,10.68,0,0,0,12.083,2ZM20.5,12a1,1,0,0,1-.97-.757l-.358-1.43L17.74,9.428a1,1,0,0,1,.035-1.94l1.4-.325.351-1.406a1,1,0,0,1,1.94,0l.355,1.418,1.418.355a1,1,0,0,1,0,1.94l-1.418.355-.355,1.418A1,1,0,0,1,20.5,12ZM16,14a1,1,0,0,0,2,0A1,1,0,0,0,16,14Zm6,4a1,1,0,0,0,2,0A1,1,0,0,0,22,18Z"/></svg>
+  </label>
+</div>
+<header class="page__head">
+  <div class="page__head--row">
+    <p class="eyebrow eyebrow--muted">Merhaba, Aziza</p>
+    <form method="post" data-demo-go="../../../">
+      <input type="hidden" name="csrfmiddlewaretoken" value="demo">
+      <button type="submit" class="link-btn">Çıkış</button>
+    </form>
+  </div>
+  <h1 class="h1">Türkçe öğrenelim.</h1>
+</header>
+<div class="home-grid">
+  <div>
+  <section class="hero-card" aria-labelledby="next-lesson-title">
+    <p class="eyebrow">
+      Sonraki ders
+    </p>
+    <h2 class="hero-card__title" id="next-lesson-title"><a href="jadval/15/">Fe&#x27;llar: hozirgi zamon</a></h2>
+    <p class="hero-card__meta">
+      Yarın, 19:00 · 60 dakika
+    </p>
+      <a class="btn btn--glass" href="#" data-demo-off="Gerçek sitede burada görüntülü ders açılır." target="_blank" rel="noopener noreferrer">
+        <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="m15 10 6-3v10l-6-3z"/></svg>
+        Derse katıl
+      </a>
+  </section>
+  <section class="section">
+    <h2 class="section__title">Yeni notlar</h2>
+    <ul class="rows">
+      <li>
+        <a class="row row--link" href="vazifa/9/">
+          <div class="row__body">
+            <p class="row__title">Bir kunim: 6 ta gap</p>
+            <p class="row__meta row__meta--clamp">Aferin! Fe&#x27;l qo&#x27;shimchalari to&#x27;g&#x27;ri.</p>
+          </div>
+          <span class="badge">Yeni</span>
+          <span class="grade">5</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section class="section">
+    <h2 class="section__title"><a href="vazifa/">Güncel ödev</a></h2>
+      <ul class="rows">
+<li>
+  <a class="row row--link" href="vazifa/10/">
+    <div class="row__body">
+      <p class="row__title">Oilam haqida 5 ta gap</p>
+      <p class="row__meta">
+        Pazartesiye kadar
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link" href="vazifa/11/">
+    <div class="row__body">
+      <p class="row__title">Test: Oila so&#x27;zlari</p>
+      <p class="row__meta">
+        Test ·
+        Çarşambaya kadar
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+</ul>
+  </section>
+  </div>
+  <div>
+  <section class="section">
+    <h2 class="section__title"><a href="jadval/">Ders programı</a></h2>
+    <ul class="rows">
+<li>
+  <a class="row row--link" href="jadval/16/">
+    <span class="row__day">ÇAR</span>
+    <div class="row__body">
+      <p class="row__title">Restoranda buyurtma berish</p>
+      <p class="row__meta">
+        Çarşamba · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link" href="jadval/17/">
+    <span class="row__day">PAZ</span>
+    <div class="row__body">
+      <p class="row__title">O&#x27;tgan zamon</p>
+      <p class="row__meta">
+        Pazar, 3 Ocak · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+<li>
+  <a class="row row--link" href="jadval/18/">
+    <span class="row__day">ÇAR</span>
+    <div class="row__body">
+      <p class="row__title">Suhbat: dam olish kuni</p>
+      <p class="row__meta">
+        Çarşamba, 6 Ocak · 19:00
+         · 60 dakika
+      </p>
+    </div>
+    <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</li>
+    </ul>
+  </section>
+  <ul class="rows quick">
+    <li>
+      <a class="row row--link" href="natijalar/">
+        <span class="icon-box icon-box--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg></span>
+        <div class="row__body">
+          <p class="row__title">Sonuçlarım</p>
+          <p class="row__meta">Tüm notlar ve gelişim grafiği</p>
+        </div>
+        <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </a>
+    </li>
+    <li>
+      <a class="row row--link" href="lugat/">
+        <span class="icon-box icon-box--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="8" width="13" height="12" rx="2"/><path d="M8 4h10a2 2 0 0 1 2 2v9"/></svg></span>
+        <div class="row__body">
+          <p class="row__title">Kelime alıştırması</p>
+          <p class="row__meta">22 kelime</p>
+        </div>
+        <svg class="row__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </a>
+    </li>
+  </ul>
+  </div>
+</div>
+<section class="install" data-install hidden>
+  <div>
+    <p class="install__title">Uygulama olarak yükle</p>
+    <p class="muted" data-install-text>Siteyi telefon ekranına ekleyin; uygulama gibi tek dokunuşla açılır.</p>
+    <p class="muted" data-install-ios hidden>Safari'de paylaş düğmesine (kareden çıkan ok) dokunun, sonra «Ana Ekrana Ekle»yi seçin.</p>
+  </div>
+  <div class="install__actions">
+    <button type="button" class="btn btn--primary btn--small" data-install-go>Yükle</button>
+    <button type="button" class="link-btn" data-install-close>Kapat</button>
+  </div>
+</section>
+  </main>
+<nav class="tabbar" aria-label="Ana bölümler">
+  <a href="./" class="tabbar__item is-active" aria-current="page">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>
+    <span>Ana sayfa</span>
+  </a>
+  <a href="jadval/" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>
+    <span>Program</span>
+  </a>
+  <a href="materiallar/" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2"/></svg>
+    <span>Materyaller</span>
+  </a>
+  <a href="vazifa/" class="tabbar__item">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+    <span>Ödev</span>
+    <span class="tabbar__count" aria-label="1 yeni not">1</span>
+  </a>
+</nav>
+</body>
+</html>
