@@ -54,6 +54,10 @@
 .lp-flow p { margin: 0; font-size: 18px; max-width: 42ch; }
 .lp-flow p::before { content: attr(data-who); display: block; margin-bottom: 2px; font-size: 14px; font-weight: 700; color: var(--text-2); }
 
+.lp-contact { display: grid; gap: 12px; max-width: 420px; }
+.lp-contact .btn { min-height: 58px; font-size: 18px; }
+.lp-contact .btn--ghost { color: var(--text); border-color: var(--line-strong); }
+
 .lp-foot { margin-top: 96px; background: #B5060F; color: #fff; }
 .lp-foot__in { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: 32px; padding-bottom: 32px; }
 .lp-foot__title { margin: 0; font-size: 18px; font-weight: 600; }
@@ -64,6 +68,8 @@
   .lp-login { padding: 0 18px; }
 }
 @media (min-width: 900px) {
+  .lp-contact { display: flex; max-width: none; }
+  .lp-contact .btn { width: auto; padding: 0 32px; }
   .lp-hero::before { width: 760px; height: 760px; right: -240px; top: -120px; }
   .lp-intro { grid-template-columns: 1fr auto; gap: 64px; padding-top: 28px; }
   .lp-intro__text { align-self: center; padding-bottom: 64px; }
